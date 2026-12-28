@@ -14,7 +14,7 @@ Build AOI systems and CV products: real time, prom. Cameras, robot shirts, Pytho
 - 🔭 Now: AOI for casting under pressure (Yolov8 + Pyqt5 + Hikrobot + Dobot)
 - 🎯 Purpose: CV/AI Engineer (Real Prod), Mlops/Integration
 - 🌱 Learning: Fastapi, Docker, 中文 (繁), English, Deutsch
-- 🏆 AIGO 潛力新星盃 - participant
+- 🏆 AIGO 潛力新星盃
 
 ## 🧰 Languages and tools
 **Languages**
